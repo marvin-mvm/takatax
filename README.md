@@ -98,7 +98,7 @@ The full list, with where each value comes from, is in
 
 ## CI/CD
 
-- [`.github/workflows/ci.yml`](.github/workflows/ci.yml): lint, type-check, unit tests and a
+- [`.github/workflows/ci.yml`](.github/workflows/ci.yml): lint, type-check, 423 passing unit tests and a
   production build on every pull request and every push to `v0.002` and `main`.
 - [`.github/workflows/trigger-deploy.yml`](.github/workflows/trigger-deploy.yml): deploys the
   background reader to Trigger.dev on merges to `main` (trusted publishing, no stored key).
