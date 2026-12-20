@@ -61,7 +61,7 @@ flowchart LR
 
 ## Deployment and CI/CD
 
-- GitHub Actions `ci.yml`: lint, type-check, 418 unit tests and a production build on every pull
+- GitHub Actions `ci.yml`: lint, type-check, 423 passing unit tests and a production build on every pull
   request and push. `trigger-deploy.yml` deploys the background reader.
 - Netlify deploys `main` to <https://takatax.netlify.app>. Work happens on a build branch and
   reaches `main` through reviewed pull requests.

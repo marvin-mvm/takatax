@@ -21,7 +21,7 @@ title on every slide, in one PDF submitted with the assignment.
 - AI coding rules: [`AGENTS.md`](../AGENTS.md), [`CLAUDE.md`](../CLAUDE.md),
   [`.cursorrules`](../.cursorrules).
 - v2 improvement: [issue #44, VAT returns (2550Q)](https://github.com/marvin-mvm/takatax/issues/44).
-- Unit tests: 418 in 42 files, for example
+- Unit tests: 423 in 43 files today (418 in 42 at submission), for example
   `supabase/functions/_shared/domain/*.test.ts` (tax engine) and
   `supabase/functions/_shared/parser/*.test.ts` (the AI reader's checks).
 - Pitch deck (all deliverables as slides): <https://takatax.netlify.app/deck>.

@@ -68,7 +68,7 @@ call is logged with its cost; a daily spending cap stops the reader.
 | A8  | The reader stops when the day's AI spend reaches the cap                                                                            | The `ai_spend` log and the cap check before every call               |
 | A9  | Every screen works at 360 px wide with no sideways scroll                                                                           | Browser checks at phone and desktop sizes                            |
 
-418 unit tests run in CI (GitHub Actions) on every pull request; the SQL checks run before every
+423 unit tests run in CI (GitHub Actions) on every pull request; the SQL checks run before every
 database change.
 
 ## 5. Architecture (summary)
